@@ -1,0 +1,10 @@
+$ curl -i -u agence-a:essai-a -X POST http://localhost:8081/api/v1/reservations -H 'Content-Type: application/json' -H 'Idempotency-Key: k-a5-1' -d '{"offreId":"O-1001","client":"Dupont"}'
+
+HTTP/1.1 201 
+Location: http://localhost:8081/api/v1/reservations/R-593c9c01
+ETag: "1"
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Tue, 01 Dec 2026 21:09:24 GMT
+
+{"reference":"R-593c9c01","offreId":"O-1001","client":"Dupont","statut":"CONFIRMEE"}

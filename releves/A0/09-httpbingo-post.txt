@@ -1,0 +1,62 @@
+$ curl -i -X POST https://httpbingo.org/post -d 'a=1'
+
+HTTP/2 200 
+access-control-allow-credentials: true
+access-control-allow-origin: *
+content-type: application/json; charset=utf-8
+date: Tue, 01 Dec 2026 21:08:57 GMT
+content-length: 835
+server: Fly/9bb2ac9a88 (2026-11-23)
+via: 2 fly.io, 2 fly.io
+fly-request-id: 01M8SQ0X935DZ19MPCQ2T8F54W-cdg
+
+{
+  "args": {},
+  "headers": {
+    "Accept": [
+      "*/*"
+    ],
+    "Content-Length": [
+      "3"
+    ],
+    "Content-Type": [
+      "application/x-www-form-urlencoded"
+    ],
+    "Host": [
+      "httpbingo.org"
+    ],
+    "User-Agent": [
+      "curl/8.16.0"
+    ],
+    "Via": [
+      "2 fly.io, 2 fly.io"
+    ],
+    "X-Forwarded-For": [
+      "[IP masquée], [IP masquée]"
+    ],
+    "X-Forwarded-Port": [
+      "443"
+    ],
+    "X-Forwarded-Proto": [
+      "https"
+    ],
+    "X-Forwarded-Ssl": [
+      "on"
+    ],
+    "X-Request-Start": [
+      "t=1796159337763438"
+    ]
+  },
+  "method": "POST",
+  "origin": "[IP masquée]",
+  "url": "https://httpbingo.org/post",
+  "data": "a=1",
+  "files": {},
+  "form": {
+    "a": [
+      "1"
+    ]
+  },
+  "json": null
+}
+

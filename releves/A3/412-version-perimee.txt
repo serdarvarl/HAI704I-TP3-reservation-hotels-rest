@@ -1,0 +1,8 @@
+$ curl -i -u agence-a:essai-a -X PUT http://localhost:8081/api/v1/reservations/R-593c9c01 -H 'Content-Type: application/json' -H 'If-Match: "1"' -d '{"client":"Durand"}'
+
+HTTP/1.1 412 
+Content-Type: application/problem+json
+Transfer-Encoding: chunked
+Date: Tue, 01 Dec 2026 21:09:25 GMT
+
+{"detail":"la réservation a changé depuis la version 1","instance":"/api/v1/reservations/R-593c9c01","status":412,"title":"Précondition non satisfaite","type":"https://hai704i.umontpellier.fr/probleme/precondition-echouee"}

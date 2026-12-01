@@ -1,0 +1,63 @@
+$ curl -i https://api.github.com/repos/spring-projects/spring-boot | head -n 60
+
+HTTP/2 200 
+date: Tue, 01 Dec 2026 21:08:56 GMT
+content-type: application/json; charset=utf-8
+cache-control: public, max-age=60, s-maxage=60
+vary: Accept,Accept-Encoding, Accept, X-Requested-With
+etag: W/"c6847b2453e152784ef71ac5776f7b2271ad4918ce7a6d8dda9dd77406edc601"
+last-modified: Tue, 01 Dec 2026 20:57:42 GMT
+x-github-media-type: github.v3; format=json
+x-github-api-version-selected: 2022-11-28
+access-control-expose-headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+access-control-allow-origin: *
+strict-transport-security: max-age=31536000; includeSubdomains; preload
+x-frame-options: deny
+x-content-type-options: nosniff
+x-xss-protection: 0
+referrer-policy: origin-when-cross-origin, strict-origin-when-cross-origin
+content-security-policy: default-src 'none'
+server: github.com
+accept-ranges: bytes
+x-ratelimit-limit: 60
+x-ratelimit-remaining: 55
+x-ratelimit-used: 5
+x-ratelimit-resource: core
+x-ratelimit-reset: 1796162830
+content-length: 7602
+x-github-request-id: E5B2:28B539:88ED0:F6371:6B0F3768
+x-github-edge-region: switzerlandnorth
+
+{
+  "id": 6296790,
+  "node_id": "MDEwOlJlcG9zaXRvcnk2Mjk2Nzkw",
+  "name": "spring-boot",
+  "full_name": "spring-projects/spring-boot",
+  "private": false,
+  "owner": {
+    "login": "spring-projects",
+    "id": 317776,
+    "node_id": "MDEyOk9yZ2FuaXphdGlvbjMxNzc3Ng==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/317776?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/spring-projects",
+    "html_url": "https://github.com/spring-projects",
+    "followers_url": "https://api.github.com/users/spring-projects/followers",
+    "following_url": "https://api.github.com/users/spring-projects/following{/other_user}",
+    "gists_url": "https://api.github.com/users/spring-projects/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/spring-projects/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/spring-projects/subscriptions",
+    "organizations_url": "https://api.github.com/users/spring-projects/orgs",
+    "repos_url": "https://api.github.com/users/spring-projects/repos",
+    "events_url": "https://api.github.com/users/spring-projects/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/spring-projects/received_events",
+    "type": "Organization",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "html_url": "https://github.com/spring-projects/spring-boot",
+  "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
+  "fork": false,
+  "url": "https://api.github.com/repos/spring-projects/spring-boot",
+  "forks_url": "https://api.github.com/repos/spring-projects/spring-boot/forks",
+

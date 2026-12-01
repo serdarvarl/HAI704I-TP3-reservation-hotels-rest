@@ -1,0 +1,80 @@
+$ curl -v 'https://data.geopf.fr/geocodage/search/?q=montpellier&limit=1' -o /dev/null
+
+* Host data.geopf.fr:443 was resolved.
+* IPv6: (none)
+* IPv4: [IP masquée]
+*   Trying [IP masquée]:443...
+* ALPN: curl offers h2,http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+*  CAfile: /opt/anaconda3/ssl/cacert.pem
+*  CApath: none
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [41 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [7123 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [392 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [52 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [52 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519 / RSASSA-PSS
+* ALPN: server accepted h2
+* Server certificate:
+*  subject: serialNumber=180 067 019; jurisdictionC=FR; businessCategory=Government Entity; C=FR; ST=Ile-de-France; O=Institut National de l’Information Géographique et Forestière; organizationIdentifier=NTRFR-180 067 019; CN=data.geopf.fr
+*  start date: Jun 24 00:00:00 2026 GMT
+*  expire date: Jan  8 23:59:59 2027 GMT
+*  subjectAltName: host "data.geopf.fr" matched cert's "data.geopf.fr"
+*  issuer: C=ES; O=Sectigo (Europe) SL; CN=Sectigo Qualified Website Authentication CA R39
+*  SSL certificate verify ok.
+*   Certificate level 0: Public key type RSA (3072/128 Bits/secBits), signed using sha256WithRSAEncryption
+*   Certificate level 1: Public key type RSA (3072/128 Bits/secBits), signed using sha384WithRSAEncryption
+*   Certificate level 2: Public key type RSA (4096/152 Bits/secBits), signed using sha384WithRSAEncryption
+* Established connection to data.geopf.fr ([IP masquée] port 443) from [IP masquée] port 58798 
+* using HTTP/2
+* [HTTP/2] [1] OPENED stream for https://data.geopf.fr/geocodage/search/?q=montpellier&limit=1
+* [HTTP/2] [1] [:method: GET]
+* [HTTP/2] [1] [:scheme: https]
+* [HTTP/2] [1] [:authority: data.geopf.fr]
+* [HTTP/2] [1] [:path: /geocodage/search/?q=montpellier&limit=1]
+* [HTTP/2] [1] [user-agent: curl/8.16.0]
+* [HTTP/2] [1] [accept: */*]
+} [5 bytes data]
+> GET /geocodage/search/?q=montpellier&limit=1 HTTP/2
+> Host: data.geopf.fr
+> User-Agent: curl/8.16.0
+> Accept: */*
+> 
+* Request completely sent off
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [57 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [57 bytes data]
+< HTTP/2 200 
+< date: Tue, 01 Dec 2026 21:08:56 GMT
+< content-type: application/json; charset=utf-8
+< content-length: 538
+< x-ratelimit-limit-second: 1
+< ratelimit-limit: 50
+< vary: Origin
+< etag: W/"21a-zOJ/OPoWXK8hK4qnOI932wrawBk"
+< strict-transport-security: max-age=31536000; includeSubDomains
+< access-control-allow-origin: *
+< access-control-allow-credentials: true
+< access-control-allow-methods: GET, PUT, POST, DELETE, PATCH, OPTIONS
+< access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization,Content-Disposition,Content-Length,X-Community
+< access-control-max-age: 1728000
+< x-iplb-request-id: 58B77930:E5AE_91EFC1E7:01BB_6B0F3768_5F8E213F:2C6F24
+< x-iplb-instance: 61218
+< 
+{ [538 bytes data]
+* Connection #0 to host data.geopf.fr:443 left intact
+

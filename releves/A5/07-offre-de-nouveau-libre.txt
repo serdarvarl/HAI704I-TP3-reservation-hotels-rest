@@ -1,0 +1,9 @@
+$ curl -i http://localhost:8081/api/v1/offres/O-1001
+
+HTTP/1.1 200 
+ETag: "661429142"
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Tue, 01 Dec 2026 21:09:25 GMT
+
+{"id":"O-1001","hotel":"Hotel Atlantique","ville":"Montpellier","etoiles":3,"lits":2,"prix":89.00,"du":"2027-01-10","au":"2027-01-15","reservee":false,"photo":"http://localhost:8081/api/v1/offres/O-1001/photo"}

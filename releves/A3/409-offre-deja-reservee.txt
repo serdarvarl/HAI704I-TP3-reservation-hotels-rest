@@ -1,0 +1,8 @@
+$ curl -i -u agence-a:essai-a -X POST http://localhost:8081/api/v1/reservations -H 'Content-Type: application/json' -H 'Idempotency-Key: k-a5-2' -d '{"offreId":"O-1001","client":"Martin"}'
+
+HTTP/1.1 409 
+Content-Type: application/problem+json
+Transfer-Encoding: chunked
+Date: Tue, 01 Dec 2026 21:09:25 GMT
+
+{"detail":"l'offre O-1001 est déjà réservée","instance":"/api/v1/reservations","status":409,"title":"Conflit avec l'état courant","type":"https://hai704i.umontpellier.fr/probleme/conflit-etat"}

@@ -1,0 +1,9 @@
+$ curl -i -u agence-a:essai-a -X POST http://localhost:8081/api/v1/reservations -H 'Content-Type: text/plain' -H 'Idempotency-Key: k-415' -d bonjour
+
+HTTP/1.1 415 
+Accept: application/json, application/*+json
+Content-Type: application/problem+json
+Transfer-Encoding: chunked
+Date: Tue, 01 Dec 2026 21:09:24 GMT
+
+{"detail":"Content-Type 'text/plain;charset=UTF-8' is not supported.","instance":"/api/v1/reservations","status":415,"title":"Unsupported Media Type"}

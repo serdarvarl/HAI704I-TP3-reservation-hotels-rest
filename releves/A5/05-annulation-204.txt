@@ -1,0 +1,6 @@
+$ curl -i -u agence-a:essai-a -X DELETE http://localhost:8081/api/v1/reservations/R-593c9c01
+
+HTTP/1.1 204 
+Date: Tue, 01 Dec 2026 21:09:25 GMT
+
+

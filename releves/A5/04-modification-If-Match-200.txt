@@ -1,0 +1,9 @@
+$ curl -i -u agence-a:essai-a -X PUT http://localhost:8081/api/v1/reservations/R-593c9c01 -H 'Content-Type: application/json' -H 'If-Match: "1"' -d '{"client":"Martin"}'
+
+HTTP/1.1 200 
+ETag: "2"
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Tue, 01 Dec 2026 21:09:25 GMT
+
+{"reference":"R-593c9c01","offreId":"O-1001","client":"Martin","statut":"CONFIRMEE"}
