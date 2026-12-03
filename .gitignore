@@ -66,3 +66,7 @@ target/
 VAROL_*.pdf
 *.mp4video/
 video/
+
+donnees/
+*.mv.db
+.DS_Store
